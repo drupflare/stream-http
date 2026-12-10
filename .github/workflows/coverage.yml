@@ -70,7 +70,7 @@ jobs:
           fi
       - name: Add Coverage as PR Comment
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: wrapper-suite-coverage
           recreate: true
